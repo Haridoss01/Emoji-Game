@@ -1,0 +1,36 @@
+.emoji-card {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  list-style-type: none;
+}
+
+.emoji-image {
+  height: 75px;
+}
+
+.emoji-btn {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff30;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-card {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    list-style-type: none;
+    width: 30%;
+  }
+
+  .emoji-image {
+    height: 10vh;
+  }
+
+  .emoji-btn {
+    background-color: #ffffff33;
+    border: 3px solid #ffffff30;
+    padding: 16px;
+    border-radius: 20px;
+  }
+}

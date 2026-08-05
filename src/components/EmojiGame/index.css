@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+.bg-container {
+  background-image: linear-gradient(to right, #9796f0, #fbc7d4);
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+.nav-bar-conatiner {
+  width: 80%;
+  margin: auto;
+}
+
+.logo {
+  height: 30px;
+}
+
+.emoji-conatiner {
+  width: 80%;
+  margin: 70px auto;
+}
+
+.emoji-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-left: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .bg-container {
+    background-image: linear-gradient(
+      to bottom right,
+      #9796f0 0.5%,
+      #fbc7d4 150%
+    );
+    height: 100%;
+    padding-bottom: 40px;
+  }
+
+  .logo {
+    height: 60px;
+  }
+
+  .emoji-conatiner {
+    width: 30%;
+    margin: 100px auto;
+  }
+
+  .emoji-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-left: 0;
+  }
+}
